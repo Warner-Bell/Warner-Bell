@@ -22,6 +22,35 @@ Agentic and generative AI workflows and solutions. Cloud-native architecture. Op
 
 ---
 
+## Featured AI Work
+
+Reference architectures and working prototypes. Each README states what is proven, what is not, and what a real deployment would still need.
+
+**Public safety and high-stakes AI**
+
+| Project | What it shows |
+|---------|---------------|
+| [911 Dispatcher Copilot](https://github.com/Warner-Bell/911-dispatcher-copilot) | Human-in-the-loop AI for a life-critical workflow. Amazon Transcribe and Amazon Bedrock suggest; the dispatcher decides. The safety model is proven by the test suite. |
+
+**Grounded generation and agent engineering**
+
+| Project | What it shows |
+|---------|---------------|
+| [BizScout](https://github.com/Warner-Bell/BizScout) | Company intelligence from public sources only, on Amplify Gen 2 and Amazon Bedrock, built so the model cannot invent names, numbers, or contacts. |
+| [Skill Studio](https://github.com/Warner-Bell/skill-studio) | The model writes the content; deterministic code owns format, validation, and packaging. |
+| [Strands Agents Labs](https://github.com/Warner-Bell/Strands-Agents-Labs) | 18 hands-on labs and starter templates for Strands Agents on Amazon Bedrock. |
+| [The Nathaniel Protocol](https://github.com/Warner-Bell/The-Nathaniel-Protocol) | An open framework for a persistent AI partner: memory, learning loops, and behavioral gates. |
+| [Kiro Web Testing](https://github.com/Warner-Bell/Kiro-Web-Testing) | Six single-file browser demos generated and iterated with the Kiro AI coding agent. |
+
+**Cloud and learning**
+
+| Project | What it shows |
+|---------|---------------|
+| [Serverless Guessing Game](https://github.com/Warner-Bell/guessing-game) | A serverless API in AWS CDK, deployed through GitHub Actions on AWS CodeBuild with no long-lived AWS keys in GitHub. |
+| [Python Learning Path](https://github.com/Warner-Bell/python-learning) | A gamified beginner Python course with a capstone project and progress-tracking tools. |
+
+---
+
 ## Focus Areas
 
 - **Agentic AI** — Building AI partners, not chatbots. Persistent memory, learning systems, proactive behavior.
